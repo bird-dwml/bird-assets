@@ -1,0 +1,95 @@
+{
+  "metadata": {
+    "project": "藍腹鷴",
+    "base_project": "藍腹鷴",
+    "type": "批註修改",
+    "asset": "portraitSpreadSide45",
+    "portrait_layout": {
+      "count": 2,
+      "target": "spreadSide45",
+      "kinds": [
+        {
+          "id": "spreadSide45",
+          "label": "展翅側面45°",
+          "spec": "展翅側面45度：鳥展翅飛行、身體側面朝向、相機在側前方45度，雙翼展開可見翼面與身體側面，尾沿身體軸線水平向後不下垂",
+          "crop_to": "variants[].portraits.spreadSide45.{image,silhouette,depth}"
+        },
+        {
+          "id": "foldedFront45",
+          "label": "合翅正面45°",
+          "spec": "合翅正面45度：鳥合翅站立、身體正面朝向、相機在正前方45度，雙翼收摺貼身，頭臉與胸腹正面可見、略帶側面立體感",
+          "crop_to": "variants[].portraits.foldedFront45.{image,silhouette,depth}"
+        }
+      ],
+      "derived": "每張立繪各自衍生剪影 SVG＋深度灰階圖",
+      "legacy_alias": "variant.portrait/silhouette/depth 同步合翅正面45°（foldedFront45）相容舊版",
+      "note": "立繪一次生成二張：展翅側面45度＋合翅正面45度，同風格同個體、形態特徵查 Wiki 鎖定一致；批註修改單張時只改 target 該張並重衍生其剪影/深度，另一張保留"
+    },
+    "style": {
+      "id": "chibi-figure-watercolor",
+      "label": "Q版公仔水彩",
+      "form": "Q版公仔",
+      "medium": "水彩",
+      "prompt": "Q版公仔水彩風：公仔般的圓潤Q版比例與立體感、水彩暈染上色、柔和高光、保留辨識特徵、手作收藏感"
+    },
+    "note": "1.翅膀應該從綠線開始。\n2.翅膀腹面紋路參考原圖第二張照片。\n3.橘色區域從脖子到胸腹以及腋下的紋路也參考原圖第二張。\n立繪雙圖規格：一次生成二張——展翅側面45度＋合翅正面45度，同風格同個體、形態查 Wiki 鎖定一致，每張各自衍生剪影 SVG＋深度灰階圖；回填 variants[].portraits.spreadSide45／foldedFront45 的 {image,silhouette,depth}，並同步 variant.portrait/silhouette/depth 為合翅正面45°相容別名。本次批註只修改「展翅側面45°」一張並重衍生其剪影/深度，另一張保留不動。",
+    "actions": [],
+    "stroke_count": 2,
+    "originals": {
+      "count": 2,
+      "items": [
+        {
+          "name": "IMG_2486.JPG",
+          "role": "main",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp139-2373c63d"
+        },
+        {
+          "name": "藍腹鷴DVW_2523.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp641215-c135cbe4",
+          "upload_state": "done",
+          "path": "inbox/2026-12-18T10-41-05-029Z-bg2-project-orig-d4471b6b.jpg",
+          "size": 480892
+        }
+      ],
+      "removed": [],
+      "removed_count": 0
+    },
+    "submitted_at": "2026-12-18T10:48:23.547Z",
+    "subject_mask": {
+      "present": false,
+      "coverage": 0,
+      "items": []
+    },
+    "image_path": "inbox/2026-12-18T10-48-26-391Z-project-1-046aeede.webp",
+    "image_url": "https://raw.githubusercontent.com/bird-dwml/bird-assets/main/inbox/2026-12-18T10-48-26-391Z-project-1-046aeede.webp",
+    "image_paths": [
+      "inbox/2026-12-18T10-48-26-391Z-project-1-046aeede.webp",
+      "inbox/2026-12-18T10-41-05-029Z-bg2-project-orig-d4471b6b.jpg"
+    ],
+    "images": [
+      {
+        "name": "annotated.webp",
+        "role": "annotated",
+        "kind": "annotated",
+        "ext": "webp",
+        "path": "inbox/2026-12-18T10-48-26-391Z-project-1-046aeede.webp",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird-assets/main/inbox/2026-12-18T10-48-26-391Z-project-1-046aeede.webp"
+      },
+      {
+        "name": "藍腹鷴DVW_2523.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-18T10-41-05-029Z-bg2-project-orig-d4471b6b.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-18T10-41-05-029Z-bg2-project-orig-d4471b6b.jpg"
+      }
+    ]
+  },
+  "issue_number": 80,
+  "issue_url": "https://github.com/bird-dwml/bird/issues/80"
+}
