@@ -1,0 +1,41 @@
+{
+  "metadata": {
+    "project": "藍腹鷴",
+    "base_project": "藍腹鷴",
+    "type": "移至回收筒",
+    "scope": "asset",
+    "stage": "views",
+    "asset": "viewSide",
+    "pose": "spread",
+    "variant_style": "chibi-figure-watercolor",
+    "cascade": true,
+    "trash_id": "mxsox4e8kb806",
+    "deleted_at": "2026-12-18T07:52:16.256Z",
+    "style": {
+      "id": "chibi-figure-watercolor",
+      "label": "Q版公仔水彩"
+    },
+    "species": {
+      "verified": true,
+      "features": [
+        "雄鳥：頭頂白色羽冠、眼周血紅色裸臉、灰色短喙",
+        "頭頸胸腹深藍黑色帶紫藍金屬光澤",
+        "上背潔白色、肩羽赤紅色",
+        "翼面黑色，覆羽羽緣藍綠金屬鱗紋",
+        "長尾中央一對白色尾羽，其餘黑色帶藍光",
+        "腳血紅色，白色距"
+      ],
+      "scientific": "Lophura swinhoii",
+      "wiki": "https://zh.wikipedia.org/wiki/%E8%93%9D%E9%B9%87"
+    },
+    "note": "軟刪除移至回收筒：展翅・側面（藍腹鷴・Q版公仔水彩）。製作端只標記 trashed，不刪檔；還原單到達時取消標記。",
+    "actions": [],
+    "stroke_count": 0,
+    "submitted_at": "2026-12-18T07:52:16.256Z",
+    "image_path": "inbox/2026-12-18T07-52-18-987Z-project-delete-7010e34d.json",
+    "image_paths": [
+      "inbox/2026-12-18T07-52-18-987Z-project-delete-7010e34d.json"
+    ],
+    "images": []
+  }
+}
