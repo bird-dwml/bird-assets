@@ -1,0 +1,162 @@
+{
+  "metadata": {
+    "project": "東方白鸛",
+    "type": "製作手繪立繪",
+    "portrait_layout": {
+      "count": 2,
+      "target": "both",
+      "kinds": [
+        {
+          "id": "spreadSide45",
+          "label": "展翅側面45°",
+          "spec": "展翅側面45度：鳥展翅飛行、身體側面朝向、相機在側前方45度，雙翼展開可見翼面與身體側面，尾沿身體軸線水平向後不下垂",
+          "crop_to": "variants[].portraits.spreadSide45.{image,silhouette,depth}"
+        },
+        {
+          "id": "foldedFront45",
+          "label": "合翅正面45°",
+          "spec": "合翅正面45度：鳥合翅站立、身體正面朝向、相機在正前方45度，雙翼收摺貼身，頭臉與胸腹正面可見、略帶側面立體感",
+          "crop_to": "variants[].portraits.foldedFront45.{image,silhouette,depth}"
+        }
+      ],
+      "derived": "每張立繪各自衍生剪影 SVG＋深度灰階圖",
+      "legacy_alias": "variant.portrait/silhouette/depth 同步合翅正面45°（foldedFront45）相容舊版",
+      "note": "立繪一次生成二張：展翅側面45度＋合翅正面45度，同風格同個體、形態特徵查 Wiki 鎖定一致；批註修改單張時只改 target 該張並重衍生其剪影/深度，另一張保留"
+    },
+    "style": {
+      "id": "realistic-pencil",
+      "label": "手繪寫實色鉛筆",
+      "form": "寫實",
+      "medium": "色鉛筆",
+      "prompt": "手繪寫實色鉛筆風：細密交叉排線、可見紙紋與筆觸方向、寫實比例、沉穩低飽和色彩、羽毛一根根刻畫"
+    },
+    "note": "\n立繪雙圖規格：一次生成二張——展翅側面45度＋合翅正面45度，同風格同個體、形態查 Wiki 鎖定一致，每張各自衍生剪影 SVG＋深度灰階圖；回填 variants[].portraits.spreadSide45／foldedFront45 的 {image,silhouette,depth}，並同步 variant.portrait/silhouette/depth 為合翅正面45°相容別名。",
+    "actions": [],
+    "stroke_count": 0,
+    "originals": {
+      "count": 5,
+      "items": [
+        {
+          "name": "白鸛DDW_3308.JPG",
+          "role": "main",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp2222271-9de7079d",
+          "upload_state": "done",
+          "path": "inbox/2026-12-18T14-25-50-343Z-bg2-project-orig-1c3b703c.jpg",
+          "size": 1666684
+        },
+        {
+          "name": "東方白鸛DVW_2502.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp201695-612ef124",
+          "upload_state": "done",
+          "path": "inbox/2026-12-18T14-25-54-251Z-bg3-project-orig-19c6dd0b.jpg",
+          "size": 151252
+        },
+        {
+          "name": "東方白鸛DVW_2544.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp222619-4dc7ae96",
+          "upload_state": "done",
+          "path": "inbox/2026-12-18T14-25-56-628Z-bg4-project-orig-eb26f758.jpg",
+          "size": 166945
+        },
+        {
+          "name": "東方白鸛DVW_3117.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp1734459-fa0e4e3b",
+          "upload_state": "done",
+          "path": "inbox/2026-12-18T14-25-59-141Z-bg5-project-orig-c51a6766.jpg",
+          "size": 1300825
+        },
+        {
+          "name": "東方白鸛DVW_3305.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp1518083-48d95e35",
+          "upload_state": "done",
+          "path": "inbox/2026-12-18T14-26-02-491Z-bg6-project-orig-a3dc5e6e.jpg",
+          "size": 1138544
+        }
+      ],
+      "removed": [],
+      "removed_count": 0
+    },
+    "submitted_at": "2026-12-18T14:27:04.466Z",
+    "subject_mask": {
+      "present": false,
+      "coverage": 0,
+      "items": []
+    },
+    "image_path": "inbox/2026-12-18T14-27-05-739Z-project-1-e79d87a0.webp",
+    "image_url": "https://raw.githubusercontent.com/bird-dwml/bird-assets/main/inbox/2026-12-18T14-27-05-739Z-project-1-e79d87a0.webp",
+    "image_paths": [
+      "inbox/2026-12-18T14-27-05-739Z-project-1-e79d87a0.webp",
+      "inbox/2026-12-18T14-25-50-343Z-bg2-project-orig-1c3b703c.jpg",
+      "inbox/2026-12-18T14-25-54-251Z-bg3-project-orig-19c6dd0b.jpg",
+      "inbox/2026-12-18T14-25-56-628Z-bg4-project-orig-eb26f758.jpg",
+      "inbox/2026-12-18T14-25-59-141Z-bg5-project-orig-c51a6766.jpg",
+      "inbox/2026-12-18T14-26-02-491Z-bg6-project-orig-a3dc5e6e.jpg"
+    ],
+    "images": [
+      {
+        "name": "annotated.webp",
+        "role": "annotated",
+        "kind": "annotated",
+        "ext": "webp",
+        "path": "inbox/2026-12-18T14-27-05-739Z-project-1-e79d87a0.webp",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird-assets/main/inbox/2026-12-18T14-27-05-739Z-project-1-e79d87a0.webp"
+      },
+      {
+        "name": "白鸛DDW_3308.JPG",
+        "role": "main",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-18T14-25-50-343Z-bg2-project-orig-1c3b703c.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-18T14-25-50-343Z-bg2-project-orig-1c3b703c.jpg"
+      },
+      {
+        "name": "東方白鸛DVW_2502.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-18T14-25-54-251Z-bg3-project-orig-19c6dd0b.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-18T14-25-54-251Z-bg3-project-orig-19c6dd0b.jpg"
+      },
+      {
+        "name": "東方白鸛DVW_2544.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-18T14-25-56-628Z-bg4-project-orig-eb26f758.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-18T14-25-56-628Z-bg4-project-orig-eb26f758.jpg"
+      },
+      {
+        "name": "東方白鸛DVW_3117.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-18T14-25-59-141Z-bg5-project-orig-c51a6766.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-18T14-25-59-141Z-bg5-project-orig-c51a6766.jpg"
+      },
+      {
+        "name": "東方白鸛DVW_3305.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-18T14-26-02-491Z-bg6-project-orig-a3dc5e6e.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-18T14-26-02-491Z-bg6-project-orig-a3dc5e6e.jpg"
+      }
+    ]
+  },
+  "issue_number": 83,
+  "issue_url": "https://github.com/bird-dwml/bird/issues/83"
+}
