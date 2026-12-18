@@ -1,0 +1,122 @@
+{
+  "metadata": {
+    "project": "藍腹鷴",
+    "base_project": "藍腹鷴",
+    "type": "製作手繪立繪",
+    "portrait_layout": {
+      "count": 2,
+      "target": "both",
+      "kinds": [
+        {
+          "id": "spreadSide45",
+          "label": "展翅側面45°",
+          "spec": "展翅側面45度：鳥展翅飛行、身體側面朝向、相機在側前方45度，雙翼展開可見翼面與身體側面，尾沿身體軸線水平向後不下垂",
+          "crop_to": "variants[].portraits.spreadSide45.{image,silhouette,depth}"
+        },
+        {
+          "id": "foldedFront45",
+          "label": "合翅正面45°",
+          "spec": "合翅正面45度：鳥合翅站立、身體正面朝向、相機在正前方45度，雙翼收摺貼身，頭臉與胸腹正面可見、略帶側面立體感",
+          "crop_to": "variants[].portraits.foldedFront45.{image,silhouette,depth}"
+        }
+      ],
+      "derived": "每張立繪各自衍生剪影 SVG＋深度灰階圖",
+      "legacy_alias": "variant.portrait/silhouette/depth 同步合翅正面45°（foldedFront45）相容舊版",
+      "note": "立繪一次生成二張：展翅側面45度＋合翅正面45度，同風格同個體、形態特徵查 Wiki 鎖定一致；批註修改單張時只改 target 該張並重衍生其剪影/深度，另一張保留"
+    },
+    "style": {
+      "id": "chibi-figure-watercolor",
+      "label": "Q版公仔水彩",
+      "form": "Q版公仔",
+      "medium": "水彩",
+      "prompt": "Q版公仔水彩風：公仔般的圓潤Q版比例與立體感、水彩暈染上色、柔和高光、保留辨識特徵、手作收藏感"
+    },
+    "note": "1.綠圈是牠的尾羽，從側面看應該看得到七根。參考原圖第二張\n2.橘圈是中央尾羽，應該比下面那七根藍色的都更長。參考原圖第二、三張。\n3.紅圈是牠的初級飛羽，應該有十根。參考原圖第三張。\n4.藍圈的白色應該從後頸延伸到背部。參考原圖第二、三張。\n立繪雙圖規格：一次生成二張——展翅側面45度＋合翅正面45度，同風格同個體、形態查 Wiki 鎖定一致，每張各自衍生剪影 SVG＋深度灰階圖；回填 variants[].portraits.spreadSide45／foldedFront45 的 {image,silhouette,depth}，並同步 variant.portrait/silhouette/depth 為合翅正面45°相容別名。",
+    "actions": [],
+    "stroke_count": 0,
+    "originals": {
+      "count": 3,
+      "items": [
+        {
+          "name": "IMG_2486.JPG",
+          "role": "main",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp139-2373c63d"
+        },
+        {
+          "name": "藍腹鷴DVW_2619.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp471423-26448120",
+          "upload_state": "done",
+          "path": "inbox/2026-12-18T12-38-52-235Z-bg1-project-orig-105bf6d8.jpg",
+          "size": 353550
+        },
+        {
+          "name": "IMG_9491.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp594887-328f8a4f",
+          "upload_state": "done",
+          "path": "inbox/2026-12-18T12-40-05-376Z-bg2-project-orig-2a74ee03.jpg",
+          "size": 446148
+        }
+      ],
+      "removed": [],
+      "removed_count": 0
+    },
+    "submitted_at": "2026-12-18T12:41:24.171Z",
+    "subject_mask": {
+      "present": false,
+      "coverage": 0,
+      "items": []
+    },
+    "image_path": "inbox/2026-12-18T12-41-26-459Z-project-1-0915b775.webp",
+    "image_url": "https://raw.githubusercontent.com/bird-dwml/bird-assets/main/inbox/2026-12-18T12-41-26-459Z-project-1-0915b775.webp",
+    "image_paths": [
+      "inbox/2026-12-18T12-41-26-459Z-project-1-0915b775.webp",
+      "inbox/2026-12-18T12-41-26-459Z-project-2-a30729bc.webp",
+      "inbox/2026-12-18T12-38-52-235Z-bg1-project-orig-105bf6d8.jpg",
+      "inbox/2026-12-18T12-40-05-376Z-bg2-project-orig-2a74ee03.jpg"
+    ],
+    "images": [
+      {
+        "name": "annotated.webp",
+        "role": "annotated",
+        "kind": "annotated",
+        "ext": "webp",
+        "path": "inbox/2026-12-18T12-41-26-459Z-project-1-0915b775.webp",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird-assets/main/inbox/2026-12-18T12-41-26-459Z-project-1-0915b775.webp"
+      },
+      {
+        "name": "IMG_2486.webp",
+        "role": "main",
+        "kind": "original",
+        "ext": "webp",
+        "path": "inbox/2026-12-18T12-41-26-459Z-project-2-a30729bc.webp",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird-assets/main/inbox/2026-12-18T12-41-26-459Z-project-2-a30729bc.webp"
+      },
+      {
+        "name": "藍腹鷴DVW_2619.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-18T12-38-52-235Z-bg1-project-orig-105bf6d8.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-18T12-38-52-235Z-bg1-project-orig-105bf6d8.jpg"
+      },
+      {
+        "name": "IMG_9491.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-18T12-40-05-376Z-bg2-project-orig-2a74ee03.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-18T12-40-05-376Z-bg2-project-orig-2a74ee03.jpg"
+      }
+    ]
+  },
+  "issue_number": 81,
+  "issue_url": "https://github.com/bird-dwml/bird/issues/81"
+}
