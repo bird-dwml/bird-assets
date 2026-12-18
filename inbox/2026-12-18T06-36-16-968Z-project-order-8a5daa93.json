@@ -1,0 +1,52 @@
+{
+  "metadata": {
+    "project": "藍腹鷴",
+    "base_project": "藍腹鷴",
+    "type": "外部3D綁骨動畫",
+    "asset": "sheet",
+    "animation_method": "external-3d-rig",
+    "variant_style": "chibi-figure-watercolor",
+    "style": {
+      "id": "chibi-figure-watercolor",
+      "label": "Q版公仔水彩",
+      "form": "Q版公仔",
+      "medium": "水彩",
+      "prompt": "Q版公仔水彩風：公仔般的圓潤Q版比例與立體感、水彩暈染上色、柔和高光、保留辨識特徵、手作收藏感"
+    },
+    "species": {
+      "scientific": "Lophura swinhoii",
+      "verified": true,
+      "features": [
+        "雄鳥：頭頂白色羽冠、眼周血紅色裸臉、灰色短喙",
+        "頭頸胸腹深藍黑色帶紫藍金屬光澤",
+        "上背潔白色、肩羽赤紅色",
+        "翼面黑色，覆羽羽緣藍綠金屬鱗紋",
+        "長尾中央一對白色尾羽，其餘黑色帶藍光",
+        "腳血紅色，白色距"
+      ],
+      "wiki": "https://zh.wikipedia.org/wiki/%E8%93%9D%E9%B9%87"
+    },
+    "note": "外部 3D 綁骨動畫：模型檔在 Google Drive 資料夾（送出時後端已檢查為新增模型），請先下載校驗後以 Blender 減面綁骨製作勾選動作，形態特徵查 Wiki 核對，並直接讀專案資產庫的立繪與視圖對照（本單不附參考圖）；完成後建置 QR 觀看頁播放 3D 動畫，並回填專案 qr.url 與 qr.playback=\"3d\"、animation_method=\"external-3d-rig\"。",
+    "actions": [
+      "待機",
+      "走路",
+      "理毛"
+    ],
+    "stroke_count": 0,
+    "submitted_at": "2026-12-18T06:36:14.390Z",
+    "image_path": "inbox/2026-12-18T06-36-16-968Z-project-order.json",
+    "image_url": "",
+    "image_paths": [],
+    "images": [],
+    "model_file": {
+      "name": "20261218143357_5da55841.fbx",
+      "size": 90879244,
+      "updated": 1797575722970,
+      "format": "fbx",
+      "source": "google-drive-folder",
+      "drive_folder": true
+    }
+  },
+  "issue_number": 71,
+  "issue_url": "https://github.com/bird-dwml/bird/issues/71"
+}
