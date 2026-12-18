@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "project": "藍腹鷴",
+    "type": "製作手繪立繪",
+    "style": {
+      "id": "chibi-figure-watercolor",
+      "label": "Q版公仔水彩",
+      "form": "Q版公仔",
+      "medium": "水彩",
+      "prompt": "Q版公仔水彩風：公仔般的圓潤Q版比例與立體感、水彩暈染上色、柔和高光、保留辨識特徵、手作收藏感"
+    },
+    "note": "",
+    "actions": [],
+    "stroke_count": 0,
+    "originals": {
+      "count": 1,
+      "items": [
+        {
+          "name": "IMG_2486.JPG",
+          "role": "main",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp125659-ccdc4f1d",
+          "upload_state": "done",
+          "path": "inbox/2026-12-18T02-40-39-409Z-bg2-project-orig-1bda2ba0.jpg",
+          "size": 94225
+        }
+      ],
+      "removed": [],
+      "removed_count": 0
+    },
+    "submitted_at": "2026-12-18T03:24:05.106Z",
+    "subject_mask": {
+      "present": false,
+      "coverage": 0,
+      "items": []
+    },
+    "image_path": "inbox/2026-12-18T03-24-07-769Z-project-1-01e816b7.webp",
+    "image_url": "https://raw.githubusercontent.com/bird-dwml/bird-assets/main/inbox/2026-12-18T03-24-07-769Z-project-1-01e816b7.webp",
+    "image_paths": [
+      "inbox/2026-12-18T03-24-07-769Z-project-1-01e816b7.webp",
+      "inbox/2026-12-18T02-40-39-409Z-bg2-project-orig-1bda2ba0.jpg"
+    ],
+    "images": [
+      {
+        "name": "annotated.webp",
+        "role": "annotated",
+        "kind": "annotated",
+        "ext": "webp",
+        "path": "inbox/2026-12-18T03-24-07-769Z-project-1-01e816b7.webp",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird-assets/main/inbox/2026-12-18T03-24-07-769Z-project-1-01e816b7.webp"
+      },
+      {
+        "name": "IMG_2486.JPG",
+        "role": "main",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-18T02-40-39-409Z-bg2-project-orig-1bda2ba0.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-18T02-40-39-409Z-bg2-project-orig-1bda2ba0.jpg"
+      }
+    ]
+  },
+  "issue_number": 68,
+  "issue_url": "https://github.com/bird-dwml/bird/issues/68"
+}
