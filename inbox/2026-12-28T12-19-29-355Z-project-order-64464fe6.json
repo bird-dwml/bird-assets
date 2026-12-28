@@ -1,0 +1,474 @@
+{
+  "metadata": {
+    "project": "灰澤鵟雄鳥",
+    "base_project": "灰澤鵟雄鳥",
+    "type": "批註修改",
+    "asset": "portraitFoldedFront45",
+    "portrait_layout": {
+      "count": 2,
+      "target": "foldedFront45",
+      "kinds": [
+        {
+          "id": "spreadSide45",
+          "label": "展翅側面45°",
+          "spec": "展翅側面45度：鳥展翅飛行、身體側面朝向、相機在側前方45度，雙翼展開可見翼面與身體側面，尾沿身體軸線水平向後不下垂",
+          "crop_to": "variants[].portraits.spreadSide45.{image,silhouette,depth}"
+        },
+        {
+          "id": "foldedFront45",
+          "label": "合翅正面45°",
+          "spec": "合翅正面45度：鳥合翅站立、身體正面朝向、相機在正前方45度，雙翼收摺貼身，頭臉與胸腹正面可見、略帶側面立體感",
+          "crop_to": "variants[].portraits.foldedFront45.{image,silhouette,depth}"
+        }
+      ],
+      "derived": "每張立繪各自衍生剪影 SVG＋深度灰階圖",
+      "legacy_alias": "variant.portrait/silhouette/depth 同步合翅正面45°（foldedFront45）相容舊版",
+      "note": "立繪一次生成二張：展翅側面45度＋合翅正面45度，同風格同個體、形態特徵查 Wiki 鎖定一致；批註修改單張時只改 target 該張並重衍生其剪影/深度，另一張保留"
+    },
+    "skeleton": {
+      "axis": "beak_to_tailtip=1",
+      "landmarks": [
+        "beak",
+        "eye",
+        "shoulder",
+        "elbow",
+        "wrist",
+        "wingtip",
+        "tailbase",
+        "tailtip",
+        "hip",
+        "knee",
+        "ankle"
+      ],
+      "rule": "物種基準(Wiki)×風格修正(自然史1.0/Q版頭約1.6);生成前軟約束附側面參考寫比例;生成後量化QC眼位/翼尖/尾長/軸線偏離>10%重製;綁骨以量測表核對骨骼起訖"
+    },
+    "style": {
+      "id": "natural-history",
+      "label": "手繪自然史（預設）",
+      "form": "寫實",
+      "medium": "水彩＋色鉛筆",
+      "prompt": "手繪自然史插畫風：水彩與色鉛筆質感、細緻柔和的深褐色輪廓（不用粗黑邊）、低飽和自然色、細密排線與層疊暈染、暖象牙紙面感、物種辨識特徵精確寫實比例"
+    },
+    "note": "紅圈處應該是由灰色漸層到白色\n立繪雙圖規格：一次生成二張——展翅側面45度＋合翅正面45度，同風格同個體、形態查 Wiki 鎖定一致，每張各自衍生剪影 SVG＋深度灰階圖；回填 variants[].portraits.spreadSide45／foldedFront45 的 {image,silhouette,depth}，並同步 variant.portrait/silhouette/depth 為合翅正面45°相容別名。本次批註只修改「合翅正面45°」一張並重衍生其剪影/深度，另一張保留不動。\n遮罩合成流程（批註修改必走，禁止整張重生成）：metadata.annotation_strokes 為圈選筆跡正規化座標。製作端先核對 annotation_base_size 與資產庫原圖尺寸一致，再以 tools/mask_composite.py prepare 在資產原圖（非 annotated.png）上裁切（含上下文邊距），只對裁切區生成修補（同構圖同尺寸、只改圈內），再 composite 羽化合成回原圖；驗證報告 outside_mask_changed_pixels 與 outside_mask_max_abs_diff 必須皆為 0（pass=true）才可回填，之後只重衍生該張剪影與深度。剪影/深度批註維持修來源圖邏輯；筆跡未閉合或多處相距遠時逐筆處理並對照 overlay。",
+    "actions": [],
+    "stroke_count": 1,
+    "annotation_strokes": [
+      {
+        "width": 17.75433078854592,
+        "color": "#e5322d",
+        "points": [
+          [
+            0.0498,
+            0.27
+          ],
+          [
+            0.0711,
+            0.27
+          ],
+          [
+            0.096,
+            0.2664
+          ],
+          [
+            0.1209,
+            0.2646
+          ],
+          [
+            0.1422,
+            0.2646
+          ],
+          [
+            0.1635,
+            0.2646
+          ],
+          [
+            0.1812,
+            0.2628
+          ],
+          [
+            0.199,
+            0.2628
+          ],
+          [
+            0.2132,
+            0.2591
+          ],
+          [
+            0.2274,
+            0.2537
+          ],
+          [
+            0.2487,
+            0.2519
+          ],
+          [
+            0.2629,
+            0.2483
+          ],
+          [
+            0.2771,
+            0.2411
+          ],
+          [
+            0.2984,
+            0.2357
+          ],
+          [
+            0.3162,
+            0.2302
+          ],
+          [
+            0.3304,
+            0.2266
+          ],
+          [
+            0.3481,
+            0.2266
+          ],
+          [
+            0.373,
+            0.2266
+          ],
+          [
+            0.4049,
+            0.2266
+          ],
+          [
+            0.4262,
+            0.2266
+          ],
+          [
+            0.444,
+            0.2248
+          ],
+          [
+            0.4688,
+            0.2248
+          ],
+          [
+            0.4866,
+            0.2248
+          ],
+          [
+            0.5079,
+            0.2248
+          ],
+          [
+            0.5292,
+            0.2248
+          ],
+          [
+            0.5363,
+            0.2302
+          ],
+          [
+            0.5505,
+            0.2375
+          ],
+          [
+            0.5612,
+            0.2447
+          ],
+          [
+            0.5683,
+            0.2519
+          ],
+          [
+            0.5754,
+            0.2609
+          ],
+          [
+            0.5754,
+            0.27
+          ],
+          [
+            0.5612,
+            0.2718
+          ],
+          [
+            0.547,
+            0.2682
+          ],
+          [
+            0.5363,
+            0.2628
+          ],
+          [
+            0.5257,
+            0.2591
+          ],
+          [
+            0.5079,
+            0.2591
+          ],
+          [
+            0.4902,
+            0.2591
+          ],
+          [
+            0.4724,
+            0.2591
+          ],
+          [
+            0.4546,
+            0.2591
+          ],
+          [
+            0.4546,
+            0.2682
+          ],
+          [
+            0.4546,
+            0.2772
+          ],
+          [
+            0.4546,
+            0.2862
+          ],
+          [
+            0.4511,
+            0.2935
+          ],
+          [
+            0.444,
+            0.2989
+          ],
+          [
+            0.4369,
+            0.3079
+          ],
+          [
+            0.4333,
+            0.3169
+          ],
+          [
+            0.4298,
+            0.326
+          ],
+          [
+            0.4298,
+            0.3368
+          ],
+          [
+            0.4262,
+            0.3476
+          ],
+          [
+            0.4156,
+            0.3567
+          ],
+          [
+            0.4014,
+            0.3621
+          ],
+          [
+            0.3801,
+            0.3657
+          ],
+          [
+            0.3659,
+            0.3693
+          ],
+          [
+            0.3481,
+            0.3729
+          ],
+          [
+            0.3233,
+            0.3747
+          ],
+          [
+            0.3055,
+            0.3783
+          ],
+          [
+            0.2878,
+            0.3837
+          ],
+          [
+            0.2664,
+            0.3874
+          ],
+          [
+            0.238,
+            0.3874
+          ],
+          [
+            0.2167,
+            0.3892
+          ],
+          [
+            0.1954,
+            0.3892
+          ],
+          [
+            0.1706,
+            0.3892
+          ],
+          [
+            0.1493,
+            0.3892
+          ],
+          [
+            0.128,
+            0.3892
+          ],
+          [
+            0.1067,
+            0.3892
+          ],
+          [
+            0.0854,
+            0.3892
+          ],
+          [
+            0.0676,
+            0.3892
+          ],
+          [
+            0.0569,
+            0.3856
+          ],
+          [
+            0.0498,
+            0.3783
+          ],
+          [
+            0.0498,
+            0.3675
+          ],
+          [
+            0.0463,
+            0.3603
+          ],
+          [
+            0.0427,
+            0.353
+          ],
+          [
+            0.0392,
+            0.344
+          ],
+          [
+            0.0392,
+            0.335
+          ],
+          [
+            0.0321,
+            0.3242
+          ],
+          [
+            0.0285,
+            0.3151
+          ],
+          [
+            0.0285,
+            0.3061
+          ],
+          [
+            0.0285,
+            0.2953
+          ],
+          [
+            0.0285,
+            0.2844
+          ],
+          [
+            0.0285,
+            0.2736
+          ],
+          [
+            0.0392,
+            0.2682
+          ],
+          [
+            0.0427,
+            0.2682
+          ]
+        ]
+      }
+    ],
+    "annotation_base_size": [
+      712,
+      1400
+    ],
+    "annotation_asset": "portraitFoldedFront45",
+    "originals": {
+      "count": 5,
+      "items": [
+        {
+          "name": "灰澤鵟DVW_0745.JPG",
+          "role": "main",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp139-6e5ca1fe"
+        },
+        {
+          "name": "灰澤鵟DVW_2506.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp140-be621674"
+        },
+        {
+          "name": "灰澤鵟DVW_9500.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp140-b94c137"
+        },
+        {
+          "name": "灰澤鵟DVW_9126.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp140-fc3ebf86"
+        },
+        {
+          "name": "灰澤鵟DVW_1193.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp1184439-3f670e1d",
+          "upload_state": "done",
+          "path": "inbox/2026-12-28T12-17-13-416Z-bg1-project-orig-06a3aa92.jpg",
+          "size": 888312
+        }
+      ],
+      "removed": [],
+      "removed_count": 0
+    },
+    "submitted_at": "2026-12-28T12:19:28.347Z",
+    "subject_mask": {
+      "present": false,
+      "coverage": 0,
+      "items": []
+    },
+    "image_path": "inbox/2026-12-28T12-19-29-355Z-project-1-d4a398cf.webp",
+    "image_url": "https://raw.githubusercontent.com/bird-dwml/bird-assets/main/inbox/2026-12-28T12-19-29-355Z-project-1-d4a398cf.webp",
+    "image_paths": [
+      "inbox/2026-12-28T12-19-29-355Z-project-1-d4a398cf.webp",
+      "inbox/2026-12-28T12-17-13-416Z-bg1-project-orig-06a3aa92.jpg"
+    ],
+    "images": [
+      {
+        "name": "annotated.webp",
+        "role": "annotated",
+        "kind": "annotated",
+        "ext": "webp",
+        "path": "inbox/2026-12-28T12-19-29-355Z-project-1-d4a398cf.webp",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird-assets/main/inbox/2026-12-28T12-19-29-355Z-project-1-d4a398cf.webp"
+      },
+      {
+        "name": "灰澤鵟DVW_1193.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-28T12-17-13-416Z-bg1-project-orig-06a3aa92.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-28T12-17-13-416Z-bg1-project-orig-06a3aa92.jpg"
+      }
+    ]
+  },
+  "issue_number": 91,
+  "issue_url": "https://github.com/bird-dwml/bird/issues/91"
+}
