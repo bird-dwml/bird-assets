@@ -1,0 +1,160 @@
+{
+  "metadata": {
+    "project": "灰澤鵟雄鳥",
+    "type": "製作手繪立繪",
+    "portrait_layout": {
+      "count": 2,
+      "target": "both",
+      "kinds": [
+        {
+          "id": "spreadSide45",
+          "label": "展翅側面45°",
+          "spec": "展翅側面45度：鳥展翅飛行、身體側面朝向、相機在側前方45度，雙翼展開可見翼面與身體側面，尾沿身體軸線水平向後不下垂",
+          "crop_to": "variants[].portraits.spreadSide45.{image,silhouette,depth}"
+        },
+        {
+          "id": "foldedFront45",
+          "label": "合翅正面45°",
+          "spec": "合翅正面45度：鳥合翅站立、身體正面朝向、相機在正前方45度，雙翼收摺貼身，頭臉與胸腹正面可見、略帶側面立體感",
+          "crop_to": "variants[].portraits.foldedFront45.{image,silhouette,depth}"
+        }
+      ],
+      "derived": "每張立繪各自衍生剪影 SVG＋深度灰階圖",
+      "legacy_alias": "variant.portrait/silhouette/depth 同步合翅正面45°（foldedFront45）相容舊版",
+      "note": "立繪一次生成二張：展翅側面45度＋合翅正面45度，同風格同個體、形態特徵查 Wiki 鎖定一致；批註修改單張時只改 target 該張並重衍生其剪影/深度，另一張保留"
+    },
+    "skeleton": {
+      "axis": "beak_to_tailtip=1",
+      "landmarks": [
+        "beak",
+        "eye",
+        "shoulder",
+        "elbow",
+        "wrist",
+        "wingtip",
+        "tailbase",
+        "tailtip",
+        "hip",
+        "knee",
+        "ankle"
+      ],
+      "rule": "物種基準(Wiki)×風格修正(自然史1.0/Q版頭約1.6);生成前軟約束附側面參考寫比例;生成後量化QC眼位/翼尖/尾長/軸線偏離>10%重製;綁骨以量測表核對骨骼起訖"
+    },
+    "style": {
+      "id": "natural-history",
+      "label": "手繪自然史（預設）",
+      "form": "寫實",
+      "medium": "水彩＋色鉛筆",
+      "prompt": "手繪自然史插畫風：水彩與色鉛筆質感、細緻柔和的深褐色輪廓（不用粗黑邊）、低飽和自然色、細密排線與層疊暈染、暖象牙紙面感、物種辨識特徵精確寫實比例"
+    },
+    "note": "\n立繪雙圖規格：一次生成二張——展翅側面45度＋合翅正面45度，同風格同個體、形態查 Wiki 鎖定一致，每張各自衍生剪影 SVG＋深度灰階圖；回填 variants[].portraits.spreadSide45／foldedFront45 的 {image,silhouette,depth}，並同步 variant.portrait/silhouette/depth 為合翅正面45°相容別名。",
+    "actions": [],
+    "stroke_count": 0,
+    "originals": {
+      "count": 4,
+      "items": [
+        {
+          "name": "灰澤鵟DVW_0745.JPG",
+          "role": "main",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp298983-186fd1",
+          "upload_state": "done",
+          "path": "inbox/2026-12-28T11-04-39-815Z-bg1-project-orig-c9983bb3.jpg",
+          "size": 224218
+        },
+        {
+          "name": "灰澤鵟DVW_2506.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp404475-7881b2cf",
+          "upload_state": "done",
+          "path": "inbox/2026-12-28T11-04-58-726Z-bg2-project-orig-b4a02b57.jpg",
+          "size": 303338
+        },
+        {
+          "name": "灰澤鵟DVW_9500.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp267367-e9d1a32",
+          "upload_state": "done",
+          "path": "inbox/2026-12-28T11-05-08-031Z-bg3-project-orig-7cee8a3c.jpg",
+          "size": 200507
+        },
+        {
+          "name": "灰澤鵟DVW_9126.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp231191-161251ec",
+          "upload_state": "done",
+          "path": "inbox/2026-12-28T11-05-13-898Z-bg4-project-orig-ac9756b6.jpg",
+          "size": 173376
+        }
+      ],
+      "removed": [],
+      "removed_count": 0
+    },
+    "submitted_at": "2026-12-28T11:05:23.625Z",
+    "subject_mask": {
+      "present": false,
+      "coverage": 0,
+      "items": []
+    },
+    "image_path": "inbox/2026-12-28T11-05-30-297Z-project-1-0c281080.webp",
+    "image_url": "https://raw.githubusercontent.com/bird-dwml/bird-assets/main/inbox/2026-12-28T11-05-30-297Z-project-1-0c281080.webp",
+    "image_paths": [
+      "inbox/2026-12-28T11-05-30-297Z-project-1-0c281080.webp",
+      "inbox/2026-12-28T11-04-39-815Z-bg1-project-orig-c9983bb3.jpg",
+      "inbox/2026-12-28T11-04-58-726Z-bg2-project-orig-b4a02b57.jpg",
+      "inbox/2026-12-28T11-05-08-031Z-bg3-project-orig-7cee8a3c.jpg",
+      "inbox/2026-12-28T11-05-13-898Z-bg4-project-orig-ac9756b6.jpg"
+    ],
+    "images": [
+      {
+        "name": "annotated.webp",
+        "role": "annotated",
+        "kind": "annotated",
+        "ext": "webp",
+        "path": "inbox/2026-12-28T11-05-30-297Z-project-1-0c281080.webp",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird-assets/main/inbox/2026-12-28T11-05-30-297Z-project-1-0c281080.webp"
+      },
+      {
+        "name": "灰澤鵟DVW_0745.JPG",
+        "role": "main",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-28T11-04-39-815Z-bg1-project-orig-c9983bb3.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-28T11-04-39-815Z-bg1-project-orig-c9983bb3.jpg"
+      },
+      {
+        "name": "灰澤鵟DVW_2506.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-28T11-04-58-726Z-bg2-project-orig-b4a02b57.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-28T11-04-58-726Z-bg2-project-orig-b4a02b57.jpg"
+      },
+      {
+        "name": "灰澤鵟DVW_9500.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-28T11-05-08-031Z-bg3-project-orig-7cee8a3c.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-28T11-05-08-031Z-bg3-project-orig-7cee8a3c.jpg"
+      },
+      {
+        "name": "灰澤鵟DVW_9126.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-28T11-05-13-898Z-bg4-project-orig-ac9756b6.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-28T11-05-13-898Z-bg4-project-orig-ac9756b6.jpg"
+      }
+    ]
+  },
+  "issue_number": 89,
+  "issue_url": "https://github.com/bird-dwml/bird/issues/89"
+}
