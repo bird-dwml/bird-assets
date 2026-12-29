@@ -1,0 +1,540 @@
+{
+  "metadata": {
+    "project": "黑鳶",
+    "type": "製作手繪立繪",
+    "portrait_layout": {
+      "count": 2,
+      "target": "both",
+      "kinds": [
+        {
+          "id": "spreadSide45",
+          "label": "展翅側面45°",
+          "spec": "展翅側面45度：鳥展翅飛行、身體側面朝向、相機在側前方45度，雙翼展開可見翼面與身體側面，尾沿身體軸線水平向後不下垂",
+          "crop_to": "variants[].portraits.spreadSide45.{image,silhouette,depth}"
+        },
+        {
+          "id": "foldedFront45",
+          "label": "合翅正面45°",
+          "spec": "合翅正面45度：鳥合翅站立、身體正面朝向、相機在正前方45度，雙翼收摺貼身，頭臉與胸腹正面可見、略帶側面立體感",
+          "crop_to": "variants[].portraits.foldedFront45.{image,silhouette,depth}"
+        }
+      ],
+      "derived": "每張立繪各自衍生剪影 SVG＋深度灰階圖",
+      "legacy_alias": "variant.portrait/silhouette/depth 同步合翅正面45°（foldedFront45）相容舊版",
+      "note": "立繪一次生成二張：展翅側面45度＋合翅正面45度，同風格同個體、形態特徵查 Wiki 鎖定一致；批註修改單張時只改 target 該張並重衍生其剪影/深度，另一張保留"
+    },
+    "skeleton": {
+      "axis": "beak_to_tailtip=1",
+      "landmarks": [
+        "beak",
+        "eye",
+        "shoulder",
+        "elbow",
+        "wrist",
+        "wingtip",
+        "tailbase",
+        "tailtip",
+        "hip",
+        "knee",
+        "ankle"
+      ],
+      "rule": "物種基準(Wiki)×風格修正(自然史1.0/Q版頭約1.6);生成前軟約束附側面參考寫比例;生成後量化QC眼位/翼尖/尾長/軸線偏離>10%重製;綁骨以量測表核對骨骼起訖"
+    },
+    "style": {
+      "id": "natural-history",
+      "label": "手繪自然史（預設）",
+      "form": "寫實",
+      "medium": "水彩＋色鉛筆",
+      "prompt": "手繪自然史插畫風：水彩與色鉛筆質感、細緻柔和的深褐色輪廓（不用粗黑邊）、低飽和自然色、細密排線與層疊暈染、暖象牙紙面感、物種辨識特徵精確寫實比例"
+    },
+    "note": "\n立繪雙圖規格：一次生成二張——展翅側面45度＋合翅正面45度，同風格同個體、形態查 Wiki 鎖定一致，每張各自衍生剪影 SVG＋深度灰階圖；回填 variants[].portraits.spreadSide45／foldedFront45 的 {image,silhouette,depth}，並同步 variant.portrait/silhouette/depth 為合翅正面45°相容別名。",
+    "actions": [],
+    "stroke_count": 0,
+    "originals": {
+      "count": 24,
+      "items": [
+        {
+          "name": "IMG_4466.JPG",
+          "role": "main",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp427067-28979f11",
+          "upload_state": "done",
+          "path": "inbox/2026-12-29T10-52-25-821Z-bg14-project-orig-0468c5e7.jpg",
+          "size": 320281
+        },
+        {
+          "name": "2D6A5531.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp488167-dd42f16a",
+          "upload_state": "done",
+          "path": "inbox/2026-12-29T10-51-49-005Z-bg2-project-orig-1d144406.jpg",
+          "size": 366108
+        },
+        {
+          "name": "2D6A5783.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp2033775-ab51d1f6",
+          "upload_state": "done",
+          "path": "inbox/2026-12-29T10-51-51-707Z-bg3-project-orig-b6762f79.jpg",
+          "size": 1525313
+        },
+        {
+          "name": "2D6A5915.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp1766083-773fc5f3",
+          "upload_state": "done",
+          "path": "inbox/2026-12-29T10-51-55-546Z-bg4-project-orig-779883dd.jpg",
+          "size": 1324543
+        },
+        {
+          "name": "2D6A5952.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp1134715-7401ed7f",
+          "upload_state": "done",
+          "path": "inbox/2026-12-29T10-51-59-009Z-bg5-project-orig-ff19074a.jpg",
+          "size": 851019
+        },
+        {
+          "name": "2D6A9401.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp1801671-fdd22c9a",
+          "upload_state": "done",
+          "path": "inbox/2026-12-29T10-52-02-282Z-bg6-project-orig-3a067292.jpg",
+          "size": 1351236
+        },
+        {
+          "name": "IMG_0369.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp558263-8c150b77",
+          "upload_state": "done",
+          "path": "inbox/2026-12-29T10-52-06-087Z-bg7-project-orig-c3cca3a8.jpg",
+          "size": 418680
+        },
+        {
+          "name": "IMG_2635.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp524175-995604d9",
+          "upload_state": "done",
+          "path": "inbox/2026-12-29T10-52-08-791Z-bg8-project-orig-34ef040a.jpg",
+          "size": 393112
+        },
+        {
+          "name": "IMG_2840.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp463143-2b45da9c",
+          "upload_state": "done",
+          "path": "inbox/2026-12-29T10-52-11-543Z-bg9-project-orig-be1fb7d6.jpg",
+          "size": 347339
+        },
+        {
+          "name": "IMG_4139.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp560583-a822e72d",
+          "upload_state": "done",
+          "path": "inbox/2026-12-29T10-52-14-059Z-bg10-project-orig-9f60bfd5.jpg",
+          "size": 420419
+        },
+        {
+          "name": "IMG_4189.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp442479-3340ec13",
+          "upload_state": "done",
+          "path": "inbox/2026-12-29T10-52-16-766Z-bg11-project-orig-8e02d870.jpg",
+          "size": 331840
+        },
+        {
+          "name": "IMG_4250.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp405379-d3857ee0",
+          "upload_state": "done",
+          "path": "inbox/2026-12-29T10-52-19-626Z-bg12-project-orig-8d647d60.jpg",
+          "size": 304016
+        },
+        {
+          "name": "IMG_4430.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp482895-74bb49e",
+          "upload_state": "done",
+          "path": "inbox/2026-12-29T10-52-23-096Z-bg13-project-orig-0682f798.jpg",
+          "size": 362152
+        },
+        {
+          "name": "IMG_8275.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp506779-96c949df",
+          "upload_state": "done",
+          "path": "inbox/2026-12-29T10-52-28-491Z-bg15-project-orig-7767e766.jpg",
+          "size": 380066
+        },
+        {
+          "name": "泰國黑鳶2D6A0295.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp1456283-c660d6fa",
+          "upload_state": "done",
+          "path": "inbox/2026-12-29T10-52-31-102Z-bg16-project-orig-c03bc597.jpg",
+          "size": 1092193
+        },
+        {
+          "name": "黑鳶2D6A8848.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp2625511-2ad4777c",
+          "upload_state": "done",
+          "path": "inbox/2026-12-29T10-52-34-302Z-bg17-project-orig-07b4b41b.jpg",
+          "size": 1969115
+        },
+        {
+          "name": "黑鳶DDW_1734.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp1719183-64bb63e",
+          "upload_state": "done",
+          "path": "inbox/2026-12-29T10-52-37-995Z-bg18-project-orig-3cf676d3.jpg",
+          "size": 1289370
+        },
+        {
+          "name": "黑鳶DDW_1873.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp1644823-bb7dd43",
+          "upload_state": "done",
+          "path": "inbox/2026-12-29T10-52-41-016Z-bg19-project-orig-36b35f08.jpg",
+          "size": 1233600
+        },
+        {
+          "name": "黑鳶DDW_3529.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp1787307-2eaf1d6b",
+          "upload_state": "done",
+          "path": "inbox/2026-12-29T10-52-44-305Z-bg20-project-orig-4dd87d12.jpg",
+          "size": 1340461
+        },
+        {
+          "name": "黑鳶DDW_3536.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp1868887-571a578f",
+          "upload_state": "done",
+          "path": "inbox/2026-12-29T10-52-48-074Z-bg21-project-orig-f811210e.jpg",
+          "size": 1401647
+        },
+        {
+          "name": "黑鳶DDW_9117.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp1800427-a2003ca4",
+          "upload_state": "done",
+          "path": "inbox/2026-12-29T10-52-51-992Z-bg22-project-orig-32cd5fff.jpg",
+          "size": 1350301
+        },
+        {
+          "name": "黑鳶DVW_1899.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp1831591-83430959",
+          "upload_state": "done",
+          "path": "inbox/2026-12-29T10-52-55-719Z-bg23-project-orig-f75b742a.jpg",
+          "size": 1373675
+        },
+        {
+          "name": "黑鳶DVW_1912.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp1871375-65e1ca5d",
+          "upload_state": "done",
+          "path": "inbox/2026-12-29T10-52-59-030Z-bg24-project-orig-e615d0a3.jpg",
+          "size": 1403513
+        },
+        {
+          "name": "黑鳶DVW_7866.JPG",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp259459-1760c3e8",
+          "upload_state": "done",
+          "path": "inbox/2026-12-29T10-53-02-584Z-bg25-project-orig-522a0bb5.jpg",
+          "size": 194576
+        }
+      ],
+      "removed": [],
+      "removed_count": 0
+    },
+    "submitted_at": "2026-12-29T11:07:26.420Z",
+    "subject_mask": {
+      "present": false,
+      "coverage": 0,
+      "items": []
+    },
+    "image_path": "inbox/2026-12-29T11-07-39-536Z-project-1-d1828c9b.webp",
+    "image_url": "https://raw.githubusercontent.com/bird-dwml/bird-assets/main/inbox/2026-12-29T11-07-39-536Z-project-1-d1828c9b.webp",
+    "image_paths": [
+      "inbox/2026-12-29T11-07-39-536Z-project-1-d1828c9b.webp",
+      "inbox/2026-12-29T10-52-25-821Z-bg14-project-orig-0468c5e7.jpg",
+      "inbox/2026-12-29T10-51-49-005Z-bg2-project-orig-1d144406.jpg",
+      "inbox/2026-12-29T10-51-51-707Z-bg3-project-orig-b6762f79.jpg",
+      "inbox/2026-12-29T10-51-55-546Z-bg4-project-orig-779883dd.jpg",
+      "inbox/2026-12-29T10-51-59-009Z-bg5-project-orig-ff19074a.jpg",
+      "inbox/2026-12-29T10-52-02-282Z-bg6-project-orig-3a067292.jpg",
+      "inbox/2026-12-29T10-52-06-087Z-bg7-project-orig-c3cca3a8.jpg",
+      "inbox/2026-12-29T10-52-08-791Z-bg8-project-orig-34ef040a.jpg",
+      "inbox/2026-12-29T10-52-11-543Z-bg9-project-orig-be1fb7d6.jpg",
+      "inbox/2026-12-29T10-52-14-059Z-bg10-project-orig-9f60bfd5.jpg",
+      "inbox/2026-12-29T10-52-16-766Z-bg11-project-orig-8e02d870.jpg",
+      "inbox/2026-12-29T10-52-19-626Z-bg12-project-orig-8d647d60.jpg",
+      "inbox/2026-12-29T10-52-23-096Z-bg13-project-orig-0682f798.jpg",
+      "inbox/2026-12-29T10-52-28-491Z-bg15-project-orig-7767e766.jpg",
+      "inbox/2026-12-29T10-52-31-102Z-bg16-project-orig-c03bc597.jpg",
+      "inbox/2026-12-29T10-52-34-302Z-bg17-project-orig-07b4b41b.jpg",
+      "inbox/2026-12-29T10-52-37-995Z-bg18-project-orig-3cf676d3.jpg",
+      "inbox/2026-12-29T10-52-41-016Z-bg19-project-orig-36b35f08.jpg",
+      "inbox/2026-12-29T10-52-44-305Z-bg20-project-orig-4dd87d12.jpg",
+      "inbox/2026-12-29T10-52-48-074Z-bg21-project-orig-f811210e.jpg",
+      "inbox/2026-12-29T10-52-51-992Z-bg22-project-orig-32cd5fff.jpg",
+      "inbox/2026-12-29T10-52-55-719Z-bg23-project-orig-f75b742a.jpg",
+      "inbox/2026-12-29T10-52-59-030Z-bg24-project-orig-e615d0a3.jpg",
+      "inbox/2026-12-29T10-53-02-584Z-bg25-project-orig-522a0bb5.jpg"
+    ],
+    "images": [
+      {
+        "name": "annotated.webp",
+        "role": "annotated",
+        "kind": "annotated",
+        "ext": "webp",
+        "path": "inbox/2026-12-29T11-07-39-536Z-project-1-d1828c9b.webp",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird-assets/main/inbox/2026-12-29T11-07-39-536Z-project-1-d1828c9b.webp"
+      },
+      {
+        "name": "IMG_4466.JPG",
+        "role": "main",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-29T10-52-25-821Z-bg14-project-orig-0468c5e7.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-29T10-52-25-821Z-bg14-project-orig-0468c5e7.jpg"
+      },
+      {
+        "name": "2D6A5531.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-29T10-51-49-005Z-bg2-project-orig-1d144406.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-29T10-51-49-005Z-bg2-project-orig-1d144406.jpg"
+      },
+      {
+        "name": "2D6A5783.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-29T10-51-51-707Z-bg3-project-orig-b6762f79.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-29T10-51-51-707Z-bg3-project-orig-b6762f79.jpg"
+      },
+      {
+        "name": "2D6A5915.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-29T10-51-55-546Z-bg4-project-orig-779883dd.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-29T10-51-55-546Z-bg4-project-orig-779883dd.jpg"
+      },
+      {
+        "name": "2D6A5952.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-29T10-51-59-009Z-bg5-project-orig-ff19074a.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-29T10-51-59-009Z-bg5-project-orig-ff19074a.jpg"
+      },
+      {
+        "name": "2D6A9401.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-29T10-52-02-282Z-bg6-project-orig-3a067292.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-29T10-52-02-282Z-bg6-project-orig-3a067292.jpg"
+      },
+      {
+        "name": "IMG_0369.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-29T10-52-06-087Z-bg7-project-orig-c3cca3a8.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-29T10-52-06-087Z-bg7-project-orig-c3cca3a8.jpg"
+      },
+      {
+        "name": "IMG_2635.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-29T10-52-08-791Z-bg8-project-orig-34ef040a.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-29T10-52-08-791Z-bg8-project-orig-34ef040a.jpg"
+      },
+      {
+        "name": "IMG_2840.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-29T10-52-11-543Z-bg9-project-orig-be1fb7d6.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-29T10-52-11-543Z-bg9-project-orig-be1fb7d6.jpg"
+      },
+      {
+        "name": "IMG_4139.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-29T10-52-14-059Z-bg10-project-orig-9f60bfd5.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-29T10-52-14-059Z-bg10-project-orig-9f60bfd5.jpg"
+      },
+      {
+        "name": "IMG_4189.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-29T10-52-16-766Z-bg11-project-orig-8e02d870.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-29T10-52-16-766Z-bg11-project-orig-8e02d870.jpg"
+      },
+      {
+        "name": "IMG_4250.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-29T10-52-19-626Z-bg12-project-orig-8d647d60.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-29T10-52-19-626Z-bg12-project-orig-8d647d60.jpg"
+      },
+      {
+        "name": "IMG_4430.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-29T10-52-23-096Z-bg13-project-orig-0682f798.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-29T10-52-23-096Z-bg13-project-orig-0682f798.jpg"
+      },
+      {
+        "name": "IMG_8275.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-29T10-52-28-491Z-bg15-project-orig-7767e766.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-29T10-52-28-491Z-bg15-project-orig-7767e766.jpg"
+      },
+      {
+        "name": "泰國黑鳶2D6A0295.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-29T10-52-31-102Z-bg16-project-orig-c03bc597.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-29T10-52-31-102Z-bg16-project-orig-c03bc597.jpg"
+      },
+      {
+        "name": "黑鳶2D6A8848.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-29T10-52-34-302Z-bg17-project-orig-07b4b41b.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-29T10-52-34-302Z-bg17-project-orig-07b4b41b.jpg"
+      },
+      {
+        "name": "黑鳶DDW_1734.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-29T10-52-37-995Z-bg18-project-orig-3cf676d3.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-29T10-52-37-995Z-bg18-project-orig-3cf676d3.jpg"
+      },
+      {
+        "name": "黑鳶DDW_1873.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-29T10-52-41-016Z-bg19-project-orig-36b35f08.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-29T10-52-41-016Z-bg19-project-orig-36b35f08.jpg"
+      },
+      {
+        "name": "黑鳶DDW_3529.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-29T10-52-44-305Z-bg20-project-orig-4dd87d12.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-29T10-52-44-305Z-bg20-project-orig-4dd87d12.jpg"
+      },
+      {
+        "name": "黑鳶DDW_3536.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-29T10-52-48-074Z-bg21-project-orig-f811210e.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-29T10-52-48-074Z-bg21-project-orig-f811210e.jpg"
+      },
+      {
+        "name": "黑鳶DDW_9117.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-29T10-52-51-992Z-bg22-project-orig-32cd5fff.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-29T10-52-51-992Z-bg22-project-orig-32cd5fff.jpg"
+      },
+      {
+        "name": "黑鳶DVW_1899.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-29T10-52-55-719Z-bg23-project-orig-f75b742a.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-29T10-52-55-719Z-bg23-project-orig-f75b742a.jpg"
+      },
+      {
+        "name": "黑鳶DVW_1912.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-29T10-52-59-030Z-bg24-project-orig-e615d0a3.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-29T10-52-59-030Z-bg24-project-orig-e615d0a3.jpg"
+      },
+      {
+        "name": "黑鳶DVW_7866.JPG",
+        "role": "reference",
+        "kind": "original",
+        "ext": "jpg",
+        "path": "inbox/2026-12-29T10-53-02-584Z-bg25-project-orig-522a0bb5.jpg",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-29T10-53-02-584Z-bg25-project-orig-522a0bb5.jpg"
+      }
+    ]
+  },
+  "issue_number": 96,
+  "issue_url": "https://github.com/bird-dwml/bird/issues/96"
+}
