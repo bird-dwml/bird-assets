@@ -1,0 +1,278 @@
+{
+  "metadata": {
+    "project": "黑鳶",
+    "base_project": "黑鳶",
+    "type": "製作視圖",
+    "asset": "views",
+    "variant_style": "natural-history",
+    "style": {
+      "id": "natural-history",
+      "label": "手繪自然史（預設）",
+      "form": "寫實",
+      "medium": "水彩＋色鉛筆",
+      "prompt": "手繪自然史插畫風：水彩與色鉛筆質感、細緻柔和的深褐色輪廓（不用粗黑邊）、低飽和自然色、細密排線與層疊暈染、暖象牙紙面感、物種辨識特徵精確寫實比例"
+    },
+    "species": {
+      "wiki": "https://zh.wikipedia.org/wiki/%E9%BB%91%E9%B8%A2",
+      "scientific": "Milvus migrans",
+      "features": [
+        "全身深褐色，頭較淡灰褐細縱紋、眼後暗耳斑",
+        "黑喙灰蠟膜、暗褐眼",
+        "翼下初級飛羽基部白斑與黑翼尖對比",
+        "長尾淺叉（魚尾形中央內凹，非深叉、非紅褐）",
+        "腹面棕褐深色羽軸縱紋、腳灰黃爪黑"
+      ],
+      "verified": true
+    },
+    "pose": "folded",
+    "views_layout": {
+      "pose": "folded",
+      "pose_label": "合翅・列印版",
+      "single_image": true,
+      "order": [
+        "front",
+        "back",
+        "side"
+      ],
+      "faces": [
+        {
+          "side": "front",
+          "label": "正圖"
+        },
+        {
+          "side": "back",
+          "label": "背圖"
+        },
+        {
+          "side": "side",
+          "label": "左/右圖"
+        }
+      ],
+      "arrangement": "horizontal",
+      "crop_gap": "每面之間留足裁切間隙，純色背景分隔",
+      "crop_to": [
+        "views.front.image",
+        "views.back.image",
+        "views.side.image"
+      ],
+      "neutral_pose": "合翅列印版中性姿勢（生成順序側圖先行：先左/右圖定版再依側圖生成正圖/背圖）：翅膀收摺貼身站立；左/右圖相機與鳥同高度水平、頭與身體同方向、喙朝身體前方、不轉頭不回望；正圖頭正中朝前、身體對稱；背圖頭背對鏡頭、不露臉、尾角與尾尖高度與側圖一致不得垂到地面；三面同站姿同基準線",
+      "volumetric": "柔和立體塑形：上方漫射光、明暗只表現形體轉折（胸腹圓弧/翅膀疊層/頭頸轉折）、無投影無強高光、羽色標記清晰、各面光影一致；立繪維持平面手繪感",
+      "derived": "裁切後每面自動衍生剪影+深度圖，回填 views.<面>.silhouette/depth"
+    },
+    "note": "產製「視圖（合翅・列印版）」（正圖／背圖／左/右圖3面同一張圖・合翅列印 3D 模型）。合翅視圖生成順序（側圖先行）：先生成左/右圖定版（站姿/身體軸線/尾角/比例基準），再以定版側圖為參考生成正圖／背圖；同風格、同個體、同比例、同一基準線，姿態以側圖為準。【合翅列印版 pose=folded】翅膀收摺貼身、站立姿勢，目的是給 3D 工具生成站立列印公仔。工程圖中性姿勢（給 3D 工具讀）：左/右圖相機與鳥同高度水平、頭與身體同方向、喙朝身體前方、不轉頭不回望；正圖頭正中朝前、身體左右對稱；背圖頭背對鏡頭、不露臉。柔和立體塑形（不要平面立繪式塗色）：上方漫射光，明暗只表現形體轉折——胸腹圓弧、翅膀疊層、頭頸轉折；無投影、無強高光、羽色標記保持清晰，三面光影方向與強度一致，給 3D 工具深度線索又不把假陰影烘進貼圖。立繪維持平面手繪感，只有視圖加塑形。白或透明底。製作端先定版左/右圖、再依側圖生成正圖/背圖，分別回填 views.front／views.back／views.side 的 image；QC三面站姿/尾角/基準線須與側圖一致（背圖尾角與側圖相同、尾尖高度一致，不得垂到地面），不一致重製該面；裁切後每面自動延伸產生剪影與深度圖（tools/silhouette.py＋tools/depthmap.py），回填 views 各面 silhouette／depth。形態正確性最重要：製作前上網搜 Wiki 比對 Milvus migrans 形態特徵，核對結果填回專案 species 欄位。",
+    "actions": [],
+    "originals": {
+      "count": 25,
+      "items": [
+        {
+          "name": "IMG_4466.JPG",
+          "role": "main",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp97-4c344f86"
+        },
+        {
+          "name": "2D6A5531.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp98-cc2247e0"
+        },
+        {
+          "name": "2D6A5783.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp98-e1badd5b"
+        },
+        {
+          "name": "2D6A5915.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp98-fad481b6"
+        },
+        {
+          "name": "2D6A5952.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp98-d405e901"
+        },
+        {
+          "name": "2D6A9401.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp98-dc3eb1bc"
+        },
+        {
+          "name": "IMG_0369.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp98-5e2a3af7"
+        },
+        {
+          "name": "IMG_2635.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp98-c6cfa302"
+        },
+        {
+          "name": "IMG_2840.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp98-d4962d6d"
+        },
+        {
+          "name": "IMG_4139.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp99-dd92c1d5"
+        },
+        {
+          "name": "IMG_4189.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp99-27ce31c4"
+        },
+        {
+          "name": "IMG_4250.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp99-fd853c1f"
+        },
+        {
+          "name": "IMG_4430.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp99-b496798e"
+        },
+        {
+          "name": "IMG_8275.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp99-6c28eee9"
+        },
+        {
+          "name": "泰國黑鳶2D6A0295.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp99-78712c88"
+        },
+        {
+          "name": "黑鳶2D6A8848.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp99-6c9c2fe3"
+        },
+        {
+          "name": "黑鳶DDW_1734.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp99-ed902ee2"
+        },
+        {
+          "name": "黑鳶DDW_1873.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp99-9830f82d"
+        },
+        {
+          "name": "黑鳶DDW_3529.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp99-785fb32c"
+        },
+        {
+          "name": "黑鳶DDW_3536.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp99-a3e74f74"
+        },
+        {
+          "name": "黑鳶DDW_9117.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp99-a87ab70d"
+        },
+        {
+          "name": "黑鳶DVW_1899.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp99-6a9c3a12"
+        },
+        {
+          "name": "黑鳶DVW_1912.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp99-f638665b"
+        },
+        {
+          "name": "黑鳶DVW_7866.JPG",
+          "role": "reference",
+          "source": "project",
+          "index": -1,
+          "src_fingerprint": "fp99-fc970dc0"
+        },
+        {
+          "name": "front.webp",
+          "role": "reference",
+          "source": "upload",
+          "index": -1,
+          "src_fingerprint": "fp126779-8679ef1c",
+          "upload_state": "done",
+          "path": "inbox/2026-12-18T02-29-00-877Z-bg1-project-orig-23f61b2a.webp",
+          "size": 95066
+        }
+      ],
+      "removed": [],
+      "removed_count": 0
+    },
+    "stroke_count": 0,
+    "submitted_at": "2026-12-30T00:13:12.792Z",
+    "image_path": "inbox/2026-12-30T00-13-28-161Z-project-1-5be28b9c.webp",
+    "image_url": "https://raw.githubusercontent.com/bird-dwml/bird-assets/main/inbox/2026-12-30T00-13-28-161Z-project-1-5be28b9c.webp",
+    "image_paths": [
+      "inbox/2026-12-30T00-13-28-161Z-project-1-5be28b9c.webp",
+      "inbox/2026-12-18T02-29-00-877Z-bg1-project-orig-23f61b2a.webp"
+    ],
+    "images": [
+      {
+        "name": "annotated.webp",
+        "role": "annotated",
+        "kind": "annotated",
+        "ext": "webp",
+        "path": "inbox/2026-12-30T00-13-28-161Z-project-1-5be28b9c.webp",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird-assets/main/inbox/2026-12-30T00-13-28-161Z-project-1-5be28b9c.webp"
+      },
+      {
+        "name": "front.webp",
+        "role": "reference",
+        "kind": "original",
+        "ext": "webp",
+        "path": "inbox/2026-12-18T02-29-00-877Z-bg1-project-orig-23f61b2a.webp",
+        "url": "https://raw.githubusercontent.com/bird-dwml/bird/main/inbox/2026-12-18T02-29-00-877Z-bg1-project-orig-23f61b2a.webp"
+      }
+    ]
+  },
+  "issue_number": 97,
+  "issue_url": "https://github.com/bird-dwml/bird/issues/97"
+}
